@@ -16,7 +16,7 @@
     "start": "vite preview --port 3000"
   },
   "dependencies": {
-    "@cloudflare/vite-plugin": "^1.72.2",
+    "@cloudflare/vite-plugin": "^2.0.3",
     "@eslint/js": "^10.0.1",
     "@fontsource/geist-sans": "^5.3.1",
     "@fontsource/pirata-one": "^5.3.1",
